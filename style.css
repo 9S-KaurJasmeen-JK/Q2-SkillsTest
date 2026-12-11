@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Background */
+.main-page {
+    background-image: url("OBMC\ GH.webp");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* Title */
+.title {
+    color: white;
+    padding: 35px 0;
+}
+
+.title h1 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+}
+
+.title p {
+    font-size: 14px;
+}
+
+/* Form */
+.form-box {
+    background-color: rgba(255, 255, 255, 0.82);
+    padding: 25px;
+    border-radius: 5px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.form-box h5 {
+    color: #333;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.form-control, .form-select {
+    background-color: white;
+}
+
+hr {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #172b46;
+    color: white;
+    padding: 12px;
+    font-size: 12px;
+}
